@@ -1,0 +1,6 @@
+{
+  "name": "Noor Live Studio - AI TikTok Host & Stream Director",
+  "description": "Production-grade control dashboard and real-time engine for autonomous Arabic virtual female AI livestream hosts on TikTok with lip-sync, Arabic NLP, compliance watchdog, and broadcast studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
